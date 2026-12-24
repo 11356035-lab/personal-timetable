@@ -10,22 +10,44 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
-# Quick-start development settings - unsuitable for production
+# 本機開發 vs. 正式上架
+# 本機：什麼都不用設定，直接 runserver 就能用（DEBUG 開啟、使用開發用金鑰）。
+# 上架：在主機上設定環境變數 DJANGO_SECRET_KEY、DJANGO_ALLOWED_HOSTS，
+#       有設定 DJANGO_SECRET_KEY 就會自動關掉 DEBUG。
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-&1nj6fp9ngvi&==8w9alq=ixil-d(fo^w7=%cq!p**!-#m7*k1'
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "")
+IS_PRODUCTION = bool(SECRET_KEY)
+if not IS_PRODUCTION:
+    # 只給本機開發用；這組金鑰已經公開在 GitHub 上，正式環境絕對不能用
+    SECRET_KEY = "django-insecure-dev-only-do-not-use-in-production"
 
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+# 需要時可以用 DJANGO_DEBUG=True / False 強制指定
+DEBUG = os.environ.get("DJANGO_DEBUG", str(not IS_PRODUCTION)).lower() in ("1", "true", "yes")
 
-ALLOWED_HOSTS = []
+# 網站網域，用逗號分隔，例如 "yourname.pythonanywhere.com"
+ALLOWED_HOSTS = [
+    host.strip()
+    for host in os.environ.get("DJANGO_ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")
+    if host.strip()
+]
+
+# 透過 HTTPS 送出表單（加選、退選）時，Django 要求來源網域在這個清單裡
+CSRF_TRUSTED_ORIGINS = [
+    f"https://{host}" for host in ALLOWED_HOSTS if host not in ("127.0.0.1", "localhost")
+]
+
+if IS_PRODUCTION:
+    # 正式環境走 HTTPS，cookie 只透過 HTTPS 傳送
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
 
 
 # Application definition
@@ -116,6 +138,8 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
+# 上架時執行 collectstatic，會把所有靜態檔（含 admin 的 CSS）收集到這裡，交給主機提供
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 
 # Email

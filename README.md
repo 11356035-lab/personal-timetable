@@ -79,6 +79,95 @@ uv run python manage.py runserver
 uv run python manage.py test pages
 ```
 
+## 網頁版（GitHub Pages + Firebase）
+`docs/` 資料夾是不需要 Python 的網頁版，可以直接放在 GitHub Pages，功能和 Django 版一樣（我的課表、課表總覽、課程清單、加退選、時間衝突、列印），而且**每個人登入後有自己的課表**。
+
+| 資料 | 存放位置 |
+|---|---|
+| 帳號 | Firebase Authentication（電子郵件／密碼、Google） |
+| 選課紀錄 | Firestore 的 `users/{uid}` 文件，`enrolled` 欄位是已加選的課程代碼 |
+| 課程資料 | `docs/data/courses.json`（固定資料，所有人共用） |
+
+### 第一次設定
+1. 到 https://console.firebase.google.com 新增專案 → 新增網頁應用程式（`</>`），把 `firebaseConfig` 貼到 `docs/js/firebase-config.js`。
+2. **Authentication → Sign-in method**：啟用「電子郵件/密碼」和「Google」。
+3. **Firestore Database**：建立資料庫 → **規則** 分頁貼上 `firestore.rules` 的內容 → 發布。
+4. push 到 GitHub 後，repo 的 **Settings → Pages** → Source 選 `main` 分支、`/docs` 資料夾。
+5. **Authentication → Settings → Authorized domains** 加入 `11356035-lab.github.io`。
+
+網址：`https://11356035-lab.github.io/personal-timetable/`
+
+### 修改課程資料
+編輯 `Data/courses.csv` 後執行：
+```
+uv run python scripts/export_courses.py
+```
+會重新產生 `docs/data/courses.json`，再 push 就會更新網站。
+
+### 本機預覽
+VS Code Live Server 開啟 `docs/index.html`（網址要包含 `/docs/`），或：
+```
+cd docs
+uv run --no-project python -m http.server 8000
+```
+開啟 http://127.0.0.1:8000/
+
+## 上架網站（PythonAnywhere）
+> 注意：目前系統只有「一份」課表，不分使用者；上架後所有訪客看到、修改的都是同一份。
+
+本機不需要任何設定。上架時，`config/settings.py` 會讀取這些環境變數：
+
+| 環境變數 | 說明 |
+|---|---|
+| `DJANGO_SECRET_KEY` | 正式環境的金鑰（必填）。有設定就會自動關閉 DEBUG |
+| `DJANGO_ALLOWED_HOSTS` | 網站網域，多個用逗號分隔，例如 `yourname.pythonanywhere.com` |
+| `DJANGO_DEBUG` | 選填，`True`／`False` 強制開關 DEBUG |
+
+產生金鑰：
+```
+uv run python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+```
+
+### 步驟
+1. 註冊 https://www.pythonanywhere.com 免費帳號，開一個 **Bash console**：
+   ```bash
+   git clone https://github.com/11356035-lab/personal-timetable.git
+   cd personal-timetable
+   python3.13 -m venv .venv && source .venv/bin/activate
+   pip install "django>=6.1.1,<6.2"
+   python manage.py migrate
+   python manage.py import_courses
+   python manage.py collectstatic --noinput
+   python manage.py createsuperuser   # 可選，要用 /admin/ 才需要
+   ```
+2. **Web** 頁籤 → Add a new web app → **Manual configuration** → 選同一個 Python 版本。
+3. **Virtualenv** 填：`/home/你的帳號/personal-timetable/.venv`
+4. 點開 **WSGI configuration file**，全部換成：
+   ```python
+   import os, sys
+   path = "/home/你的帳號/personal-timetable"
+   if path not in sys.path:
+       sys.path.insert(0, path)
+   os.environ["DJANGO_SETTINGS_MODULE"] = "config.settings"
+   os.environ["DJANGO_SECRET_KEY"] = "貼上剛剛產生的金鑰"
+   os.environ["DJANGO_ALLOWED_HOSTS"] = "你的帳號.pythonanywhere.com"
+   from django.core.wsgi import get_wsgi_application
+   application = get_wsgi_application()
+   ```
+5. **Static files**：URL 填 `/static/`，Directory 填 `/home/你的帳號/personal-timetable/staticfiles`
+6. 勾選 **Force HTTPS**，按 **Reload**，開啟 `https://你的帳號.pythonanywhere.com`
+
+### 之後更新網站
+本機 `git push` 後，在 PythonAnywhere 的 Bash：
+```bash
+cd ~/personal-timetable && source .venv/bin/activate
+git pull
+python manage.py migrate
+python manage.py import_courses      # 課程資料有改才需要
+python manage.py collectstatic --noinput
+```
+再到 Web 頁籤按 **Reload**。
+
 ## 個人 Git 操作筆記
 
 ### 帳戶確認

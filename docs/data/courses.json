@@ -1,0 +1,1111 @@
+[
+ {
+  "code": "IM101",
+  "name": "全民國防教育(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "林宜靜",
+  "classroom": "藝404",
+  "credits": 1.0,
+  "category": "一般",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 1,
+    "end": 1
+   }
+  ]
+ },
+ {
+  "code": "IM102",
+  "name": "健康與護理(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "林秀霞",
+  "classroom": "藝404",
+  "credits": 1.0,
+  "category": "一般",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 4,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM103",
+  "name": "體育一(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "方竹君",
+  "classroom": "藝404",
+  "credits": 1.0,
+  "category": "一般",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 8,
+    "end": 9
+   }
+  ]
+ },
+ {
+  "code": "IM104",
+  "name": "程式設計(一)(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "林宏仁",
+  "classroom": "電707(承曦樓)",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 1,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "code": "IM105",
+  "name": "會計學(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "吳嘉蕙",
+  "classroom": "藝404",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM106",
+  "name": "計算機概論(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "陳信宏",
+  "classroom": "電708(承曦樓)",
+  "credits": 1.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 2,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "code": "IM107",
+  "name": "國文(一)(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "許佩玉",
+  "classroom": "藝404",
+  "credits": 3.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM108",
+  "name": "數學一(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "陳杏棻",
+  "classroom": "藝404",
+  "credits": 4.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 3,
+    "end": 4
+   },
+   {
+    "weekday": 3,
+    "start": 3,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM109",
+  "name": "英文(一)(上)",
+  "className": "五專資管一年甲班",
+  "teacher": "黃惠瑜",
+  "classroom": "藝404",
+  "credits": 3.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM110",
+  "name": "地理",
+  "className": "五專資管一年甲班",
+  "teacher": "賴栗葦",
+  "classroom": "藝404",
+  "credits": 2.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 2,
+    "end": 3
+   }
+  ]
+ },
+ {
+  "code": "IM111",
+  "name": "藝術生活",
+  "className": "五專資管一年甲班",
+  "teacher": "蕭文杰",
+  "classroom": "藝404",
+  "credits": 2.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 3,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM112",
+  "name": "會計學(上)實習",
+  "className": "五專資管一年甲班",
+  "teacher": "吳嘉蕙",
+  "classroom": "藝404",
+  "credits": 1.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM113",
+  "name": "程式設計(一)(上)實習",
+  "className": "五專資管一年甲班",
+  "teacher": "林宏仁",
+  "classroom": "電707(承曦樓)",
+  "credits": 1.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 7,
+    "end": 8
+   }
+  ]
+ },
+ {
+  "code": "IM114",
+  "name": "計算機概論(上)實習",
+  "className": "五專資管一年甲班",
+  "teacher": "陳信宏",
+  "classroom": "電708(承曦樓)",
+  "credits": 1.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 3,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM115",
+  "name": "運算思維",
+  "className": "五專資管一年甲班",
+  "teacher": "張隆君",
+  "classroom": "藝404",
+  "credits": 2.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 8,
+    "end": 9
+   }
+  ]
+ },
+ {
+  "code": "IM116",
+  "name": "歷史",
+  "className": "五專資管一年甲班",
+  "teacher": "張廷",
+  "classroom": "藝404",
+  "credits": 2.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM201",
+  "name": "國文(二)(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "段致成",
+  "classroom": "藝405",
+  "credits": 3.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM202",
+  "name": "英文(二)(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "范雅芬",
+  "classroom": "藝405",
+  "credits": 3.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM203",
+  "name": "物理",
+  "className": "五專資管二年甲班",
+  "teacher": "蔡志勤",
+  "classroom": "藝405",
+  "credits": 1.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 7,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM204",
+  "name": "化學",
+  "className": "五專資管二年甲班",
+  "teacher": "蔡志勤",
+  "classroom": "藝405",
+  "credits": 1.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 8,
+    "end": 8
+   }
+  ]
+ },
+ {
+  "code": "IM205",
+  "name": "體育二(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "謝順風",
+  "classroom": "藝405",
+  "credits": 1.0,
+  "category": "一般",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM206",
+  "name": "數學二(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "陳秋良",
+  "classroom": "藝405",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM207",
+  "name": "數學二(上)實習",
+  "className": "五專資管二年甲班",
+  "teacher": "陳秋良",
+  "classroom": "藝405",
+  "credits": 0.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 3,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM208",
+  "name": "經濟學(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "王慶熙",
+  "classroom": "藝405",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM209",
+  "name": "程式設計(二)(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "葉承達",
+  "classroom": "資401",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 5
+   }
+  ]
+ },
+ {
+  "code": "IM210",
+  "name": "程式設計(二)(上)實習",
+  "className": "五專資管二年甲班",
+  "teacher": "葉承達",
+  "classroom": "資401",
+  "credits": 0.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 6,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM211",
+  "name": "管理學(上)",
+  "className": "五專資管二年甲班",
+  "teacher": "劉智華",
+  "classroom": "藝405",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 3,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM212",
+  "name": "多媒體製作導論",
+  "className": "五專資管二年甲班",
+  "teacher": "胡凱翔",
+  "classroom": "資401",
+  "credits": 3.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM213",
+  "name": "資料處理",
+  "className": "五專資管二年甲班",
+  "teacher": "許瑞娟",
+  "classroom": "電707(承曦樓)",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 5,
+    "end": 5
+   }
+  ]
+ },
+ {
+  "code": "IM214",
+  "name": "資料處理實習",
+  "className": "五專資管二年甲班",
+  "teacher": "許瑞娟",
+  "classroom": "電707(承曦樓)",
+  "credits": 0.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 6,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM215",
+  "name": "服務學習(專科部)",
+  "className": "五專資管二年甲班",
+  "teacher": "劉智華",
+  "classroom": "藝405",
+  "credits": 1.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 2,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "code": "IM301",
+  "name": "體育三(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "李俞麟",
+  "classroom": "藝406",
+  "credits": 1.0,
+  "category": "一般",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM302",
+  "name": "系統分析與設計(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "丁慧瑩",
+  "classroom": "藝406",
+  "credits": 2.5,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 2,
+    "end": 3
+   }
+  ]
+ },
+ {
+  "code": "IM303",
+  "name": "微積分(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "陳秋良",
+  "classroom": "藝406",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 7,
+    "end": 9
+   }
+  ]
+ },
+ {
+  "code": "IM304",
+  "name": "資訊管理導論",
+  "className": "五專資管三年甲班",
+  "teacher": "黃燕萍",
+  "classroom": "電708(承曦樓)",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM305",
+  "name": "電子商務",
+  "className": "五專資管三年甲班",
+  "teacher": "唐日新",
+  "classroom": "藝406",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM306",
+  "name": "電腦網路(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "謝文欽",
+  "classroom": "資401",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM307",
+  "name": "國文(三)(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "許佩玉",
+  "classroom": "藝406",
+  "credits": 3.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM308",
+  "name": "英文(三)(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "王嬿惠",
+  "classroom": "藝406",
+  "credits": 3.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM309",
+  "name": "系統分析與設計(上)實習",
+  "className": "五專資管三年甲班",
+  "teacher": "丁慧瑩",
+  "classroom": "藝406",
+  "credits": 0.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 4,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM310",
+  "name": "英語會話(二)(上)",
+  "className": "五專資管三年甲班",
+  "teacher": "顏嬿真",
+  "classroom": "藝406",
+  "credits": 1.5,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 5,
+    "end": 5
+   }
+  ]
+ },
+ {
+  "code": "IM311",
+  "name": "英語會話(二)(上)實習",
+  "className": "五專資管三年甲班",
+  "teacher": "顏嬿真",
+  "classroom": "藝406",
+  "credits": 0.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 6,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM312",
+  "name": "網站應用程式設計",
+  "className": "五專資管三年甲班",
+  "teacher": "林俊杰",
+  "classroom": "電708(承曦樓)",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 5,
+    "end": 5
+   }
+  ]
+ },
+ {
+  "code": "IM313",
+  "name": "網站應用程式設計實習",
+  "className": "五專資管三年甲班",
+  "teacher": "林俊杰",
+  "classroom": "電708(承曦樓)",
+  "credits": 0.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 6,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM401",
+  "name": "資料庫管理系統",
+  "className": "五專資管四年甲班",
+  "teacher": "葉明貴",
+  "classroom": "電708(承曦樓)",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM402",
+  "name": "行動商務",
+  "className": "五專資管四年甲班",
+  "teacher": "葉承達",
+  "classroom": "資401",
+  "credits": 3.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM403",
+  "name": "國文四(上)",
+  "className": "五專資管四年甲班",
+  "teacher": "蕭開元",
+  "classroom": "藝407",
+  "credits": 2.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 2,
+    "end": 3
+   }
+  ]
+ },
+ {
+  "code": "IM404",
+  "name": "英文四(上)",
+  "className": "五專資管四年甲班",
+  "teacher": "談玉儀",
+  "classroom": "視聽教室(國際樓)",
+  "credits": 2.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM405",
+  "name": "國文四(上)實習",
+  "className": "五專資管四年甲班",
+  "teacher": "蕭開元",
+  "classroom": "藝407",
+  "credits": 0.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 4,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM406",
+  "name": "英文四(上)實習",
+  "className": "五專資管四年甲班",
+  "teacher": "談玉儀",
+  "classroom": "視聽教室(國際樓)",
+  "credits": 0.0,
+  "category": "通必",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 7,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM407",
+  "name": "統計學(上)",
+  "className": "五專資管四年甲班",
+  "teacher": "朱佩慧",
+  "classroom": "電602(承曦樓)",
+  "credits": 2.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 5,
+    "end": 5
+   }
+  ]
+ },
+ {
+  "code": "IM408",
+  "name": "統計學(上)實習",
+  "className": "五專資管四年甲班",
+  "teacher": "朱佩慧",
+  "classroom": "電602(承曦樓)",
+  "credits": 0.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 6,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM409",
+  "name": "互動設計",
+  "className": "五專資管四年甲班",
+  "teacher": "蔡文隆",
+  "classroom": "電703(承曦樓)",
+  "credits": 3.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 5,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM410",
+  "name": "專題工具應用",
+  "className": "五專資管四年甲班",
+  "teacher": "林宏仁",
+  "classroom": "電707(承曦樓)",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM411",
+  "name": "軍訓(選修)",
+  "className": "五專資管四年甲班",
+  "teacher": "待聘",
+  "classroom": "待排",
+  "credits": 2.0,
+  "category": "選修",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 8,
+    "end": 9
+   }
+  ]
+ },
+ {
+  "code": "IM501",
+  "name": "資訊系統專案設計(二)(A組)",
+  "className": "五專資管五年甲班",
+  "teacher": "唐日新",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM502",
+  "name": "資訊系統專案設計(二)(B組)",
+  "className": "五專資管五年甲班",
+  "teacher": "蔡文隆",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM503",
+  "name": "資訊系統專案設計(二)(C組)",
+  "className": "五專資管五年甲班",
+  "teacher": "林育志",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM504",
+  "name": "心理學",
+  "className": "五專資管五年甲班",
+  "teacher": "江坤勱",
+  "classroom": "藝407",
+  "credits": 2.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 3,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM505",
+  "name": "資訊系統專案設計(二)(E組)",
+  "className": "五專資管五年甲班",
+  "teacher": "葉明貴",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM506",
+  "name": "職場英文(上)",
+  "className": "五專資管五年甲班",
+  "teacher": "蕭婉珍",
+  "classroom": "藝403",
+  "credits": 2.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 5,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "code": "IM507",
+  "name": "管理數學",
+  "className": "五專資管五年甲班",
+  "teacher": "吳蘭珍",
+  "classroom": "藝408",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 2,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM508",
+  "name": "資訊系統專案設計(二)(D組)",
+  "className": "五專資管五年甲班",
+  "teacher": "林志宗",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM509",
+  "name": "企業網路應用",
+  "className": "五專資管五年甲班",
+  "teacher": "楊新生",
+  "classroom": "藝408",
+  "credits": 3.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM510",
+  "name": "資訊系統專案設計(二)(F組)",
+  "className": "五專資管五年甲班",
+  "teacher": "林宏仁",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM511",
+  "name": "資訊系統專案設計(二)(G組)",
+  "className": "五專資管五年甲班",
+  "teacher": "蘇建興",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM512",
+  "name": "資訊系統專案設計(二)(H組)",
+  "className": "五專資管五年甲班",
+  "teacher": "徐國鈞",
+  "classroom": "待排",
+  "credits": 3.0,
+  "category": "專必",
+  "times": [
+   {
+    "weekday": 1,
+    "start": 5,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "code": "IM513",
+  "name": "物聯網應用",
+  "className": "五專資管五年甲班",
+  "teacher": "謝文欽",
+  "classroom": "資402",
+  "credits": 3.0,
+  "category": "專選",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 2,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "code": "IM514",
+  "name": "軍訓(選修)",
+  "className": "五專資管五年甲班",
+  "teacher": "待聘",
+  "classroom": "待排",
+  "credits": 2.0,
+  "category": "選修",
+  "times": [
+   {
+    "weekday": 4,
+    "start": 8,
+    "end": 9
+   }
+  ]
+ }
+]

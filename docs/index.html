@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登入｜個人課表</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="login">
+    <h1 class="brand" aria-label="個人課表">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40">
+          <rect x="2" y="6" width="36" height="32" rx="6" fill="currentColor" opacity=".18"/>
+          <rect x="2" y="6" width="36" height="10" rx="6" fill="currentColor"/>
+          <rect x="9" y="2" width="4" height="9" rx="2" fill="currentColor"/>
+          <rect x="27" y="2" width="4" height="9" rx="2" fill="currentColor"/>
+          <rect x="9" y="21" width="9" height="6" rx="2" fill="currentColor"/>
+          <rect x="22" y="21" width="9" height="6" rx="2" fill="currentColor" opacity=".55"/>
+          <rect x="9" y="30" width="9" height="5" rx="2" fill="currentColor" opacity=".55"/>
+        </svg>
+      </span>
+      <span class="brand-text">個人課表</span>
+    </h1>
+
+    <p id="config-warning" class="notice notice-warn" hidden>
+      尚未設定 Firebase：請在 <code>docs/js/firebase-config.js</code> 填入你的專案設定。
+    </p>
+
+    <form id="login-form" novalidate>
+      <label class="field">
+        <span class="visually-hidden">電子郵件（帳號）</span>
+        <input id="email" type="email" name="email" placeholder="電子郵件（帳號）" autocomplete="username" required>
+      </label>
+      <label class="field">
+        <span class="visually-hidden">密碼</span>
+        <input id="password" type="password" name="password" placeholder="密碼" autocomplete="current-password" minlength="6" required>
+      </label>
+      <label class="field" id="confirm-field" hidden>
+        <span class="visually-hidden">再次輸入密碼</span>
+        <input id="password-confirm" type="password" name="password-confirm" placeholder="再次輸入密碼" autocomplete="new-password" minlength="6">
+      </label>
+
+      <p id="message" class="notice" role="alert" hidden></p>
+
+      <div class="links">
+        <a href="#" id="toggle-mode">註冊新帳號</a>
+        <a href="#" id="forgot-password">忘記密碼</a>
+      </div>
+      <a href="#" id="google-login" class="plain-link">使用 Google 帳號登入</a>
+
+      <button type="submit" id="submit-btn" class="btn-primary">
+        <span id="submit-text">登入</span>
+      </button>
+    </form>
+
+    <p class="footer-text">
+      <span id="footer-question">還沒有帳號嗎？</span><a href="#" id="toggle-mode-footer">立即註冊</a>
+    </p>
+  </main>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>
