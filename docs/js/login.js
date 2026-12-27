@@ -22,6 +22,7 @@ const toggleModeFooter = document.getElementById("toggle-mode-footer");
 const footerQuestion = document.getElementById("footer-question");
 
 let isRegister = false; // false = 登入模式，true = 註冊模式
+let isSigningIn = false; // 正在登入／註冊：等個人資料存好才跳轉
 
 if (!isConfigured) {
   document.getElementById("config-warning").hidden = false;
@@ -29,7 +30,7 @@ if (!isConfigured) {
 
 // 已經登入的人直接進首頁
 onAuthStateChanged(auth, (user) => {
-  if (user) {
+  if (user && !isSigningIn) {
     location.replace("home.html");
   }
 });
@@ -101,6 +102,20 @@ async function saveUserProfile(user) {
   );
 }
 
+// 登入成功後：先存個人資料再進首頁
+// 存檔失敗或超過 5 秒沒回應（例如網路不穩）也照樣進首頁，不擋住登入
+async function finishSignIn(user) {
+  try {
+    await Promise.race([
+      saveUserProfile(user),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("儲存個人資料逾時")), 5000)),
+    ]);
+  } catch (error) {
+    console.error(error);
+  }
+  location.replace("home.html");
+}
+
 function setBusy(busy) {
   submitBtn.disabled = busy;
 }
@@ -123,13 +138,14 @@ form.addEventListener("submit", async (event) => {
   }
 
   setBusy(true);
+  isSigningIn = true;
   try {
     const credential = isRegister
       ? await createUserWithEmailAndPassword(auth, email, password)
       : await signInWithEmailAndPassword(auth, email, password);
-    await saveUserProfile(credential.user);
-    location.replace("home.html");
+    await finishSignIn(credential.user);
   } catch (error) {
+    isSigningIn = false;
     console.error(error);
     showMessage(errorText(error));
     setBusy(false);
@@ -140,11 +156,12 @@ form.addEventListener("submit", async (event) => {
 document.getElementById("google-login").addEventListener("click", async (event) => {
   event.preventDefault();
   hideMessage();
+  isSigningIn = true;
   try {
     const credential = await signInWithPopup(auth, new GoogleAuthProvider());
-    await saveUserProfile(credential.user);
-    location.replace("home.html");
+    await finishSignIn(credential.user);
   } catch (error) {
+    isSigningIn = false;
     if (error.code === "auth/popup-closed-by-user" || error.code === "auth/cancelled-popup-request") {
       return; // 使用者自己關掉視窗，不算錯誤
     }
