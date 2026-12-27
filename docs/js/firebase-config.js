@@ -6,12 +6,12 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/13.2.0/firebase-auth
 import { getFirestore } from "https://www.gstatic.com/firebasejs/13.2.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyCI2QpQwpeIXhIpMxvAdUmip_Au2kezUm8",
+  authDomain: "personal-timetable-19f29.firebaseapp.com",
+  projectId: "personal-timetable-19f29",
+  storageBucket: "personal-timetable-19f29.firebasestorage.app",
+  messagingSenderId: "1026383698996",
+  appId: "1:1026383698996:web:274afe16efa8d247d6fe61",
 };
 
 // 還沒填設定時，頁面會顯示提醒
